@@ -1,0 +1,167 @@
+# =========================
+# Python
+# =========================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+develop-eggs/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual Environment
+venv/
+env/
+ENV/
+.venv/
+
+# =========================
+# Streamlit
+# =========================
+.streamlit/secrets.toml
+
+# =========================
+# Environment Variables
+# =========================
+.env
+.env.*
+*.env
+
+# =========================
+# Database
+# =========================
+*.db
+*.sqlite
+*.sqlite3
+
+# Keep sample database if needed
+#!database/sample.db
+
+# =========================
+# Uploaded Receipts & Files
+# =========================
+uploads/
+receipts/
+exports/
+temp/
+tmp/
+cache/
+
+# Ignore generated reports
+*.csv
+*.xlsx
+*.xls
+*.pdf
+*.json
+
+# Keep sample data
+!sample_data/
+!sample_data/**
+
+# =========================
+# Logs
+# =========================
+*.log
+logs/
+
+# =========================
+# OCR Temporary Files
+# =========================
+*.txt
+*.hocr
+*.tsv
+
+# =========================
+# Images (Generated)
+# =========================
+processed_images/
+debug_images/
+output_images/
+
+# =========================
+# IDEs
+# =========================
+.vscode/
+.idea/
+*.iml
+
+# =========================
+# Jupyter
+# =========================
+.ipynb_checkpoints/
+
+# =========================
+# macOS
+# =========================
+.DS_Store
+
+# =========================
+# Windows
+# =========================
+Thumbs.db
+Desktop.ini
+
+# =========================
+# Linux
+# =========================
+*~
+
+# =========================
+# Testing
+# =========================
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.nox/
+
+# =========================
+# Type Checkers
+# =========================
+.mypy_cache/
+.pyre/
+.pytype/
+
+# =========================
+# Build Artifacts
+# =========================
+*.spec
+*.manifest
+
+# =========================
+# Secrets & API Keys
+# =========================
+config.py
+credentials.json
+service_account.json
+google_credentials.json
+apikeys.json
+
+# =========================
+# Node (if frontend is added)
+# =========================
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# =========================
+# Miscellaneous
+# =========================
+*.bak
+*.tmp
+*.swp
+*.swo
